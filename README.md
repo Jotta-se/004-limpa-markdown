@@ -1,6 +1,6 @@
 # 📚 Limpa Markdown Orchestrator
 
-Ferramenta inteligente para inventário, deduplicação e higienização de arquivos Markdown, otimizada para acervos de livros e pipelines de RAG (Retrieval-Augmented Generation).
+Ferramenta inteligente para inventário, cópia e higienização de arquivos Markdown, otimizada para acervos de livros e pipelines de RAG (Retrieval-Augmented Generation).
 
 ## ✨ Funcionalidades
 
